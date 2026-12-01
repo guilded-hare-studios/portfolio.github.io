@@ -141,10 +141,45 @@ section {
 
 .list-item {
     min-height: 120px;
+    padding: 24px;
     background-color: var(--surface);
     border: 1px solid var(--border);
     border-left: 4px solid var(--accent-orange);
     border-radius: 12px;
+}
+
+/* Engine Sections */
+.engine-heading {
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+    color: var(--accent-blue);
+    font-size: 1.6em;
+}
+
+.tutorial-item {
+    border-left-color: var(--accent-blue);
+}
+
+.tutorial-heading {
+    margin-bottom: 12px;
+    color: var(--accent-orange);
+}
+
+/* Question and Answer */
+.qa-intro {
+    margin-bottom: 8px;
+}
+
+.qa-question {
+    margin: 24px 0 8px;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 1.05em;
+    color: var(--accent-blue);
+}
+
+.qa-answer {
+    margin-bottom: 8px;
 }
 
 /* Footer */
