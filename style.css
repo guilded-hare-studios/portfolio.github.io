@@ -1,0 +1,120 @@
+:root {
+  --bg: #0f1117;
+  --surface: #171a23;
+  --surface-alt: #1f2330;
+  --border: #2a2f3f;
+  --text: #e6e8ef;
+  --text-muted: #9aa1b5;
+  --accent: #7c5cff;
+  --accent-alt: #22d3b6;
+  --max-width: 1100px;
+  --radius: 12px;
+  --gap: 24px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+a { color: var(--accent-alt); text-decoration: none; }
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.site-header .inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap);
+}
+
+.brand { color: var(--text); font-weight: 700; font-size: 1.2rem; }
+
+.nav { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.nav a {
+  color: var(--text-muted);
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: background .2s, color .2s;
+}
+
+.nav a:hover { background: var(--surface-alt); color: var(--text); }
+
+.nav a.active { background: var(--accent); color: #fff; }
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 48px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.hero {
+  min-height: 280px;
+  background: linear-gradient(135deg, var(--surface-alt), var(--surface));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  border-top: 3px solid var(--accent);
+}
+
+.page-title-area {
+  min-height: 80px;
+  border-bottom: 2px solid var(--accent);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--gap);
+}
+
+.card {
+  min-height: 220px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform .2s, border-color .2s;
+}
+
+.card:hover { transform: translateY(-3px); border-color: var(--accent-alt); }
+
+.list { display: flex; flex-direction: column; gap: var(--gap); }
+
+.list-item {
+  min-height: 120px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.site-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  min-height: 64px;
+}
+
+@media (max-width: 600px) {
+  .site-header .inner { flex-direction: column; }
+}
