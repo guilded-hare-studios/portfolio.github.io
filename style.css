@@ -96,7 +96,6 @@ section {
 
 .nav-links .active-link {
     color: var(--accent-orange);
-    text-shadow: 0 0 5px var(--accent-orange);
 }
 
 /* Hero Section */
