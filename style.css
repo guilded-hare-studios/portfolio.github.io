@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto+Mono:wght@400;700&display=swap');
 
 /* Basic Reset and Fonts */
 body, h1, h2, h3, p, ul {
@@ -10,9 +10,8 @@ body, h1, h2, h3, p, ul {
 body {
     background-color: var(--color-primary-bg);
     color: var(--color-text);
-    font-family: 'Source Sans 3', sans-serif;
-    font-size: 1.05rem;
-    line-height: 1.7;
+    font-family: 'Roboto Mono', monospace;
+    line-height: 1.6;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -23,25 +22,26 @@ body {
 }
 
 h1, h2 {
-    font-family: 'Lora', Georgia, serif;
-    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
 }
 
-h3 {
-    font-family: 'Lora', Georgia, serif;
-    font-weight: 600;
+h3, h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
 }
 
 /* Color Palette Variables */
 :root {
-    --color-primary-bg: #171b19;
-    --color-surface: #222925;
-    --color-surface-alt: #2d3831;
-    --color-border: #46564b;
-    --color-accent-orange: #e7a477;
-    --color-accent-blue: #9bbdb0;
-    --color-text: #f3eee6;
-    --color-text-muted: #c1b9ac;
+    --color-primary-bg: #0a1628;
+    --color-surface: #10223d;
+    --color-surface-alt: #173056;
+    --color-border: #25437a;
+    --color-accent-orange: #ff8c1a;
+    --color-accent-blue: #3b9eff;
+    --color-text: #eef3fa;
+    --color-text-muted: #9fb3d1;
 }
 
 /* General Layout */
@@ -54,14 +54,15 @@ section {
 }
 
 /* Navbar */
-.navbar {
+.navbar,
+.Navagation,
+.Navagaion {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 5%;
     background-color: var(--color-surface);
     border-bottom: 1px solid var(--color-border);
-    box-shadow: 0 4px 18px rgb(0 0 0 / 15%);
     position: sticky;
     top: 0;
     z-index: 100;
@@ -71,6 +72,7 @@ section {
     color: var(--color-text);
     font-size: 1.5em;
     font-weight: 900;
+    font-family: 'Orbitron', sans-serif;
     text-decoration: none;
     text-transform: uppercase;
 }
@@ -87,8 +89,8 @@ section {
 .nav-links a {
     color: var(--color-text);
     text-decoration: none;
-    font-weight: 600;
-    transition: color 0.2s ease;
+    font-weight: 700;
+    transition: color 0.3s;
 }
 
 .nav-links a:hover {
@@ -129,14 +131,13 @@ section {
     min-height: 220px;
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
-    border-radius: 16px;
-    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 12px;
+    transition: transform 0.3s, border-color 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
     border-color: var(--color-accent-blue);
-    box-shadow: 0 12px 28px rgb(0 0 0 / 22%);
 }
 
 .game-card {
@@ -183,9 +184,7 @@ section {
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
     border-left: 4px solid var(--color-accent-orange);
-    border-radius: 16px;
-    text-align: center;
-    box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+    border-radius: 12px;
 }
 
 /* Engine Sections */
@@ -211,15 +210,20 @@ section {
     margin-bottom: 8px;
 }
 
-.qa-question {
+.qa-question,
+.question1, .question2, .question3, .question4, .question5 {
     margin: 24px 0 8px;
-    font-family: 'Source Sans 3', sans-serif;
-    font-weight: 700;
+    font-family: 'Roboto Mono', monospace;
     font-size: 1.05em;
     color: var(--color-accent-blue);
 }
 
-.qa-answer {
+.qa-answer,
+.answer1, .answer2, .answer3, .answer4, .answer5 {
+    margin-bottom: 8px;
+}
+
+.intro {
     margin-bottom: 8px;
 }
 
@@ -239,7 +243,7 @@ section {
 
 /* Responsive */
 @media (max-width: 600px) {
-    .navbar {
+    .navbar, .Navagation, .Navagaion {
         flex-direction: column;
         gap: 12px;
     }
