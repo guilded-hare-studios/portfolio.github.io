@@ -9,10 +9,10 @@ body, h1, h2, h3, p, ul {
 
 /* Color Palette Variables */
 :root {
-    --primary-bg: #0d0d0d;
-    --surface: #1a1a1a;
-    --surface-alt: #2a2a2a;
-    --border: #333;
+    --primary-bg: #0a1628;
+    --surface: #10223d;
+    --surface-alt: #173056;
+    --border: #25437a;
     --accent-orange: #ff8c1a;
     --accent-cyan: #3498db;
     --text-color: #E0E0E0;
