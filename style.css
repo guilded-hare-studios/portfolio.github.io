@@ -7,18 +7,26 @@ body, h1, h2, h3, p, ul {
     box-sizing: border-box;
 }
 
+/* Color Palette Variables */
+:root {
+    --primary-bg: #0d0d0d;
+    --surface: #1a1a1a;
+    --surface-alt: #2a2a2a;
+    --border: #333;
+    --accent-orange: #ff8c1a;
+    --accent-cyan: #3498db;
+    --text-color: #E0E0E0;
+    --text-muted: #999;
+}
+
 body {
-    background-color: var(--color-primary-bg);
-    color: var(--color-text);
+    background-color: var(--primary-bg);
+    color: var(--text-color);
     font-family: 'Roboto Mono', monospace;
     line-height: 1.6;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-}
-
-.main-content {
-    flex: 1;
 }
 
 h1, h2 {
@@ -32,20 +40,9 @@ h3, h4 {
     font-weight: 700;
 }
 
-/* Color Palette Variables */
-:root {
-    --color-primary-bg: #0a1628;
-    --color-surface: #10223d;
-    --color-surface-alt: #173056;
-    --color-border: #25437a;
-    --color-accent-orange: #ff8c1a;
-    --color-accent-blue: #3b9eff;
-    --color-text: #eef3fa;
-    --color-text-muted: #9fb3d1;
-}
-
 /* General Layout */
 .main-content {
+    flex: 1;
     padding: 40px 5%;
 }
 
@@ -61,18 +58,16 @@ section {
     justify-content: space-between;
     align-items: center;
     padding: 20px 5%;
-    background-color: var(--color-surface);
-    border-bottom: 1px solid var(--color-border);
+    background-color: var(--surface);
     position: sticky;
     top: 0;
     z-index: 100;
 }
 
 .logo a {
-    color: var(--color-text);
+    color: var(--text-color);
     font-size: 1.5em;
     font-weight: 900;
-    font-family: 'Orbitron', sans-serif;
     text-decoration: none;
     text-transform: uppercase;
 }
@@ -87,22 +82,22 @@ section {
 }
 
 .nav-links a {
-    color: var(--color-text);
+    color: var(--text-color);
     text-decoration: none;
     font-weight: 700;
     transition: color 0.3s;
 }
 
 .nav-links a:hover {
-    color: var(--color-accent-orange);
+    color: var(--accent-orange);
 }
 
 .nav-links .active-link {
-    color: var(--color-accent-orange);
+    color: var(--accent-orange);
 }
 
 .nav-links a:focus-visible {
-    outline: 2px solid var(--color-accent-orange);
+    outline: 2px solid var(--accent-orange);
     outline-offset: 4px;
     border-radius: 2px;
 }
@@ -110,34 +105,32 @@ section {
 /* Hero Section */
 .hero {
     min-height: 60vh;
-    background: linear-gradient(135deg, var(--color-surface-alt), var(--color-surface));
-    border-top: 3px solid var(--color-accent-orange);
+    background: linear-gradient(rgb(0 0 0 / 60%), rgb(0 0 0 / 60%)), var(--primary-bg);
 }
 
 /* Page Title Area */
 .page-title-area {
     min-height: 80px;
-    border-bottom: 2px solid var(--color-accent-orange);
+    border-bottom: 1px solid var(--border);
 }
 
 /* Card Grid */
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 24px;
+    gap: 30px;
 }
 
 .card {
     min-height: 220px;
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 12px;
-    transition: transform 0.3s, border-color 0.3s;
+    background-color: var(--surface);
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-3px);
-    border-color: var(--color-accent-blue);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgb(0 0 0 / 50%);
 }
 
 .game-card {
@@ -152,8 +145,7 @@ section {
     position: relative;
     overflow: hidden;
     aspect-ratio: 16 / 9;
-    background-color: var(--color-surface-alt);
-    border-bottom: 1px solid var(--color-border);
+    background-color: var(--surface-alt);
 }
 
 .card-media img {
@@ -181,28 +173,20 @@ section {
 .list-item {
     min-height: 120px;
     padding: 24px;
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-left: 4px solid var(--color-accent-orange);
-    border-radius: 12px;
+    background-color: var(--surface);
+    border-radius: 8px;
 }
 
-/* Engine Sections */
+/* Section Headings */
 .engine-heading {
     margin-bottom: 20px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--color-border);
-    color: var(--color-accent-blue);
-    font-size: 1.6em;
-}
-
-.tutorial-item {
-    border-left-color: var(--color-accent-blue);
+    color: var(--accent-orange);
+    font-size: 2em;
 }
 
 .tutorial-heading {
     margin-bottom: 12px;
-    color: var(--color-accent-orange);
+    color: var(--accent-orange);
 }
 
 /* Question and Answer */
@@ -215,7 +199,7 @@ section {
     margin: 24px 0 8px;
     font-family: 'Roboto Mono', monospace;
     font-size: 1.05em;
-    color: var(--color-accent-blue);
+    color: var(--accent-cyan);
 }
 
 .qa-answer,
@@ -230,32 +214,32 @@ section {
 /* Footer */
 .copyright-do-not-steal {
     min-height: 64px;
-    padding: 20px 5%;
+    padding: 40px 5%;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    background-color: var(--color-surface);
-    border-top: 3px solid var(--color-accent-orange);
-    color: var(--color-text-muted);
-    font-size: 0.85em;
+    background-color: var(--surface);
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.9em;
 }
 
 /* Responsive */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     .navbar, .Navagation, .Navagaion {
         flex-direction: column;
-        gap: 12px;
+        padding: 10px 5%;
     }
 
     .nav-links {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 10px 16px;
+        margin-top: 10px;
     }
 
     .nav-links li {
-        margin-left: 0;
+        margin: 5px 10px;
     }
 
     .main-content {
